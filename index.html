@@ -76,6 +76,9 @@ p{margin:0 0 14px;max-width:44em}
 .skills{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:18px}
 .skill{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:20px 22px}
 .skill h3{font-family:var(--display);font-size:19px;margin:0 0 10px}
+.skill p{font-size:15.5px;color:var(--muted);margin-bottom:10px}
+.skill p strong{color:var(--ink)}
+.skill .chips{margin-top:14px}
 .chips{display:flex;flex-wrap:wrap;gap:8px;margin:0;padding:0;list-style:none}
 .chips li{font-size:14px;padding:4px 11px;border-radius:99px;border:1px solid var(--line);background:var(--bg)}
 
@@ -101,6 +104,7 @@ footer{padding:32px 0 48px;color:var(--muted);font-size:14px;border-top:1px soli
     <a class="brand" href="#top">Hoang Trung Hieu</a>
     <nav aria-label="Main">
       <a href="#experience">Experience</a>
+      <a href="#projects">Projects</a>
       <a href="#skills">Skills</a>
       <a href="#education">Education</a>
       <a href="#contact">Contact</a>
@@ -116,6 +120,7 @@ footer{padding:32px 0 48px;color:var(--muted);font-size:14px;border-top:1px soli
         <p class="lead">IT support specialist with 2+ years across helpdesk, store infrastructure and 24/7 cybersecurity product support. I’m now moving towards IT Security Support and SOC work.</p>
         <div class="btns">
           <a class="btn primary" href="#experience">See my experience</a>
+          <a class="btn" href="Hoang-Trung-Hieu-CVIT-ENG.pdf" download>Download CV (PDF)</a>
           <a class="btn" href="mailto:hthawesome@gmail.com">Email me</a>
         </div>
         <ul class="facts">
@@ -192,19 +197,41 @@ footer{padding:32px 0 48px;color:var(--muted);font-size:14px;border-top:1px soli
     </div>
   </section>
 
-  <!--
-  PROJECTS (add when you have real repositories). Copy this block above #education:
-
-  <section id="projects"><div class="wrap">
-    <h2>Projects</h2>
-    <div class="skills">
-      <div class="skill">
-        <h3><a href="https://github.com/USERNAME/REPO">Repository name</a></h3>
-        <p>One sentence on what you built and what you learned.</p>
-        <ul class="chips"><li>Zabbix</li><li>Linux</li></ul>
+  <section id="projects">
+    <div class="wrap">
+      <h2>Projects</h2>
+      <p>Selected work from my roles. Lab write-ups will be added here as I publish them.</p>
+      <div class="skills">
+        <div class="skill">
+          <h3>New store IT rollout</h3>
+          <p><strong>Problem:</strong> every new WinMart/WinMart+ store needs a working network and equipment before it opens.</p>
+          <p><strong>My part:</strong> deployed network infrastructure, computers and IT equipment, and checked switches, cabling and port indicators to catch physical connectivity faults.</p>
+          <ul class="chips"><li>LAN/WAN</li><li>Wi-Fi</li><li>Switches</li><li>Cabling</li></ul>
+        </div>
+        <div class="skill">
+          <h3>Network monitoring across 200 stores</h3>
+          <p><strong>Problem:</strong> service interruptions at stores need to be spotted early.</p>
+          <p><strong>My part:</strong> reviewed node status and alerts in PRTG Network Monitor and Zabbix, checked FortiGate 40F status and connectivity, and escalated incidents to the right teams.</p>
+          <ul class="chips"><li>PRTG</li><li>Zabbix</li><li>FortiGate 40F</li></ul>
+        </div>
+        <div class="skill">
+          <h3>Security platform customer support</h3>
+          <p><strong>Problem:</strong> customers needed their security tools installed, connected and accessible.</p>
+          <p><strong>My part:</strong> handled 15–20 tickets per day, guided installation and endpoint deployment, investigated agent, portal and IP/port issues, and managed accounts and permissions.</p>
+          <ul class="chips"><li>SIEM</li><li>SOAR</li><li>EDR</li><li>Anti-DDoS</li></ul>
+        </div>
       </div>
     </div>
-  </div></section>
+  </section>
+
+  <!--
+  LAB PROJECTS (add when you publish a real repo). Copy one card into the grid above:
+
+  <div class="skill">
+    <h3><a href="https://github.com/hthawesome-cyber/REPO">Repository name</a></h3>
+    <p>One sentence on what you built and what you learned.</p>
+    <ul class="chips"><li>Zabbix</li><li>Linux</li></ul>
+  </div>
   -->
 
   <section id="education">
@@ -231,7 +258,8 @@ footer{padding:32px 0 48px;color:var(--muted);font-size:14px;border-top:1px soli
       <p>I’m open to IT Security Support and Security Operations roles. The quickest way to reach me is email.</p>
       <div class="btns">
         <a class="btn primary" href="mailto:hthawesome@gmail.com">hthawesome@gmail.com</a>
-        <a class="btn" href="https://github.com/USERNAME">GitHub profile</a>
+        <a class="btn" href="Hoang-Trung-Hieu-CVIT-ENG.pdf" download>Download CV (PDF)</a>
+        <a class="btn" href="https://github.com/hthawesome-cyber">GitHub profile</a>
       </div>
     </div>
   </section>
