@@ -2,7 +2,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Hoang%20Trung%20Hieu&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=IT%20Support%20%E2%80%A2%20Network%20Infrastructure%20%E2%80%A2%20Cybersecurity%20Support&descSize=16&descAlignY=60" alt="header" />
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=2C9CDB&center=true&vCenter=true&width=640&lines=IT+Infrastructure+%26+Support+Specialist;Supporting+SIEM+%7C+SOAR+%7C+EDR+%7C+SOC+%7C+Anti-DDoS;CCNA+Certified+%7C+Network+Monitoring+%7C+FortiGate;Moving+towards+Security+Operations+(SOC))](https://github.com/USERNAME)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=2C9CDB&center=true&vCenter=true&width=640&lines=IT+Infrastructure+%26+Support+Specialist;Supporting+SIEM+%7C+SOAR+%7C+EDR+%7C+SOC+%7C+Anti-DDoS;CCNA+Certified+%7C+Network+Monitoring+%7C+FortiGate;Moving+towards+Security+Operations+(SOC))](https://github.com/hthawesome-cyber)
 
 ![Location](https://img.shields.io/badge/Based_in-Thai_Nguyen,_Vietnam-0A66C2?style=for-the-badge&logo=googlemaps&logoColor=white)
 ![Status](https://img.shields.io/badge/Open_to-IT_Security_Support_%2F_SOC-2ea44f?style=for-the-badge&logo=hackthebox&logoColor=white)
@@ -126,10 +126,10 @@ I'm an IT professional with **2+ years of hands-on experience** across IT helpde
 
 | Project | Description | Tech |
 |---|---|---|
-| 🔎 [**soc-home-lab**](https://github.com/USERNAME/soc-home-lab) | Home lab for log collection, alerting and basic detection | `Linux` `SIEM` |
-| 📡 [**network-monitoring-lab**](https://github.com/USERNAME/network-monitoring-lab) | Zabbix/PRTG monitoring setup with alert rules and dashboards | `Zabbix` `SNMP` |
-| 🛠️ [**it-support-runbooks**](https://github.com/USERNAME/it-support-runbooks) | Troubleshooting guides for network, AD and endpoint issues | `Markdown` `Windows` `Linux` |
-| 🌐 [**ccna-labs**](https://github.com/USERNAME/ccna-labs) | Packet Tracer / GNS3 labs: VLAN, routing, ACL | `Cisco` `Packet Tracer` |
+| 🔎 [**soc-home-lab**](https://github.com/hthawesome-cyber/soc-home-lab) | Home lab for log collection, alerting and basic detection | `Linux` `SIEM` |
+| 📡 [**network-monitoring-lab**](https://github.com/hthawesome-cyber/network-monitoring-lab) | Zabbix/PRTG monitoring setup with alert rules and dashboards | `Zabbix` `SNMP` |
+| 🛠️ [**it-support-runbooks**](https://github.com/hthawesome-cyber/it-support-runbooks) | Troubleshooting guides for network, AD and endpoint issues | `Markdown` `Windows` `Linux` |
+| 🌐 [**ccna-labs**](https://github.com/hthawesome-cyber/ccna-labs) | Packet Tracer / GNS3 labs: VLAN, routing, ACL | `Cisco` `Packet Tracer` |
 
 ---
 
@@ -137,10 +137,10 @@ I'm an IT professional with **2+ years of hands-on experience** across IT helpde
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=USERNAME&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="stats" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=USERNAME&layout=compact&theme=tokyonight&hide_border=true" alt="top languages" />
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=hthawesome-cyber&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="stats" />
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=hthawesome-cyber&layout=compact&theme=tokyonight&hide_border=true" alt="top languages" />
 
-<img src="https://streak-stats.demolab.com?user=USERNAME&theme=tokyonight&hide_border=true" alt="streak" />
+<img src="https://streak-stats.demolab.com?user=hthawesome-cyber&theme=tokyonight&hide_border=true" alt="streak" />
 
 </div>
 
