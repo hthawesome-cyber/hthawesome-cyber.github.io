@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hoang Trung Hieu | IT Support &amp; Cybersecurity Support</title>
+<meta name="description" content="Portfolio of Hoang Trung Hieu: IT infrastructure support, network monitoring and cybersecurity product support (SIEM, SOAR, EDR, SOC, Anti-DDoS).">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🛡️</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#EDF1F5; --surface:#FFFFFF; --ink:#0F2238; --muted:#55657A; --line:#CBD5E0;
+  --accent:#1D5FD1; --alert:#D9822B; --accent-ink:#FFFFFF;
+  --display:"Bricolage Grotesque","Segoe UI",system-ui,sans-serif;
+  --body:"IBM Plex Sans","Segoe UI",system-ui,-apple-system,sans-serif;
+}
+@media (prefers-color-scheme: dark){
+  :root{ --bg:#0C1522; --surface:#121F30; --ink:#E6EDF5; --muted:#8FA1B5; --line:#25364B;
+    --accent:#5B9BFF; --alert:#F0A04B; --accent-ink:#0C1522; }
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--body);font-size:17px;line-height:1.6}
+a{color:var(--accent)}
+a:focus-visible,button:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:4px}
+.wrap{max-width:1080px;margin:0 auto;padding:0 24px}
+
+header.top{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+header.top .wrap{display:flex;align-items:center;justify-content:space-between;height:60px}
+.brand{font-family:var(--display);font-weight:700;font-size:18px;color:var(--ink);text-decoration:none}
+nav a{margin-left:22px;color:var(--muted);text-decoration:none;font-size:15px;font-weight:500}
+nav a:hover{color:var(--ink)}
+
+/* hero */
+.hero{padding:72px 0 56px}
+.hero .wrap{display:grid;grid-template-columns:1.05fr .95fr;gap:40px;align-items:center}
+h1{font-family:var(--display);font-weight:700;font-size:clamp(40px,6vw,68px);line-height:1.02;letter-spacing:-.02em;margin:0 0 18px}
+.lead{font-size:19px;color:var(--muted);max-width:34em;margin:0 0 28px}
+.btns{display:flex;flex-wrap:wrap;gap:12px}
+.btn{display:inline-block;padding:12px 20px;border-radius:8px;font-weight:600;font-size:15px;text-decoration:none;border:1.5px solid var(--ink);color:var(--ink)}
+.btn.primary{background:var(--accent);border-color:var(--accent);color:var(--accent-ink)}
+.btn:hover{transform:translateY(-1px)}
+.facts{display:flex;flex-wrap:wrap;gap:8px 20px;margin:26px 0 0;padding:0;list-style:none;color:var(--muted);font-size:15px}
+.facts li::before{content:"";display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--accent);margin-right:8px}
+
+.topo{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:14px 14px 10px}
+.topo svg{display:block;width:100%;height:auto}
+.topo figcaption{font-size:13.5px;color:var(--muted);padding:8px 6px 2px}
+.status{font-weight:600;color:var(--ink)}
+.status[data-state="alert"]{color:var(--alert)}
+.link{stroke:var(--line);stroke-width:1.4}
+.node{fill:var(--accent);transition:fill .3s}
+.node.alert{fill:var(--alert)}
+.hub{fill:var(--ink)}
+.hubtext{fill:var(--bg);font:700 13px var(--display)}
+
+section{padding:56px 0;border-top:1px solid var(--line)}
+h2{font-family:var(--display);font-size:clamp(28px,4vw,38px);letter-spacing:-.01em;margin:0 0 28px;line-height:1.1}
+p{margin:0 0 14px;max-width:44em}
+
+/* timeline */
+.tl{list-style:none;margin:0;padding:0 0 0 26px;border-left:2px solid var(--line)}
+.tl li{position:relative;padding:0 0 38px 8px}
+.tl li::before{content:"";position:absolute;left:-35px;top:6px;width:14px;height:14px;border-radius:50%;background:var(--bg);border:3px solid var(--accent)}
+.tl li:first-child::before{background:var(--accent)}
+.when{font-size:14px;color:var(--muted);font-weight:500}
+.tl h3{font-family:var(--display);font-size:22px;margin:2px 0 2px;line-height:1.25}
+.org{color:var(--muted);margin:0 0 12px;font-weight:500}
+.tl ul{margin:0;padding-left:20px;max-width:46em}
+.tl li li{padding:0 0 5px;position:static}
+.tl li li::before{display:none}
+
+/* skills */
+.skills{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:18px}
+.skill{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:20px 22px}
+.skill h3{font-family:var(--display);font-size:19px;margin:0 0 10px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:0;padding:0;list-style:none}
+.chips li{font-size:14px;padding:4px 11px;border-radius:99px;border:1px solid var(--line);background:var(--bg)}
+
+.two{display:grid;grid-template-columns:1fr 1fr;gap:32px}
+.two h3{font-family:var(--display);font-size:20px;margin:0 0 6px}
+.two p{color:var(--muted);margin-bottom:4px}
+
+#contact p{font-size:19px}
+footer{padding:32px 0 48px;color:var(--muted);font-size:14px;border-top:1px solid var(--line)}
+
+@media (max-width:820px){
+  .hero .wrap,.two{grid-template-columns:1fr}
+  nav a{margin-left:14px}
+  .hero{padding-top:44px}
+}
+@media (prefers-reduced-motion: reduce){ html{scroll-behavior:auto} .btn:hover{transform:none} .node{transition:none} }
+</style>
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="#top">Hoang Trung Hieu</a>
+    <nav aria-label="Main">
+      <a href="#experience">Experience</a>
+      <a href="#skills">Skills</a>
+      <a href="#education">Education</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+  <div class="hero">
+    <div class="wrap">
+      <div>
+        <h1>I keep networks up and security tools working.</h1>
+        <p class="lead">IT support specialist with 2+ years across helpdesk, store infrastructure and 24/7 cybersecurity product support. I’m now moving towards IT Security Support and SOC work.</p>
+        <div class="btns">
+          <a class="btn primary" href="#experience">See my experience</a>
+          <a class="btn" href="mailto:hthawesome@gmail.com">Email me</a>
+        </div>
+        <ul class="facts">
+          <li>CCNA certified</li>
+          <li>SIEM, SOAR, EDR, SOC, Anti-DDoS support</li>
+          <li>Thai Nguyen, Vietnam</li>
+        </ul>
+      </div>
+
+      <figure class="topo" style="margin:0">
+        <svg id="topo" viewBox="0 0 400 340" role="img" aria-label="Illustration of a central monitoring hub connected to many store network nodes"></svg>
+        <figcaption>Illustration: one hub watching a store network. <span class="status" id="status" data-state="ok" aria-live="polite">All nodes up</span></figcaption>
+      </figure>
+    </div>
+  </div>
+
+  <section id="experience">
+    <div class="wrap">
+      <h2>Experience</h2>
+      <ol class="tl">
+        <li>
+          <span class="when">12/2025 – Present</span>
+          <h3>IT Infrastructure Implementation &amp; Support Specialist</h3>
+          <p class="org">The CrownX Joint Stock Company (Masan Group)</p>
+          <ul>
+            <li>Support IT infrastructure across 200 WinMart/WinMart+ stores: computers, LAN/WAN, Wi-Fi and peripherals.</li>
+            <li>Deploy network infrastructure, computers and equipment so new stores are ready to open.</li>
+            <li>Monitor network availability with PRTG Network Monitor and Zabbix, reviewing node status and alerts.</li>
+            <li>Check Fortinet FortiGate 40F status and connectivity, and inspect switches, cabling and port indicators.</li>
+            <li>Give remote support and escalate incidents to the right teams.</li>
+          </ul>
+        </li>
+        <li>
+          <span class="when">4/2025 – 11/2025</span>
+          <h3>24/7 Technical Support Specialist</h3>
+          <p class="org">Viettel Cyber Security</p>
+          <ul>
+            <li>Handled 15–20 tickets per day for SIEM, SOAR, EDR, SOC and Anti-DDoS solutions.</li>
+            <li>Guided customers through security software installation and endpoint deployment.</li>
+            <li>Investigated endpoint-agent, portal-access, IP/port connectivity and system-baseline issues.</li>
+            <li>Created and updated user accounts and permissions on security platforms.</li>
+            <li>Coordinated complex incidents with engineering teams and kept customers updated on open tickets.</li>
+          </ul>
+        </li>
+        <li>
+          <span class="when">8/2023 – 2/2025</span>
+          <h3>IT Helpdesk</h3>
+          <p class="org">FPT Software Hanoi</p>
+          <ul>
+            <li>Resolved about 20 support tickets per day to keep daily operations running.</li>
+            <li>Installed laptops and desktops, and troubleshot Windows, Linux and macOS issues.</li>
+            <li>Diagnosed LAN and workstation connectivity problems.</li>
+            <li>Administered Active Directory: created users, reset passwords, unlocked accounts.</li>
+            <li>Maintained printers, fax machines, projectors and IP phones.</li>
+          </ul>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <section id="skills">
+    <div class="wrap">
+      <h2>Skills</h2>
+      <div class="skills">
+        <div class="skill"><h3>Cybersecurity product support</h3>
+          <ul class="chips"><li>SIEM</li><li>SOAR</li><li>EDR</li><li>SOC</li><li>Anti-DDoS</li><li>Agent &amp; portal troubleshooting</li></ul></div>
+        <div class="skill"><h3>Network &amp; monitoring</h3>
+          <ul class="chips"><li>TCP/IP</li><li>DNS</li><li>LAN/WAN</li><li>Wi-Fi</li><li>FortiGate 40F</li><li>PRTG</li><li>Zabbix</li></ul></div>
+        <div class="skill"><h3>Systems &amp; access</h3>
+          <ul class="chips"><li>Windows</li><li>Linux</li><li>macOS</li><li>Active Directory</li><li>User &amp; permission admin</li></ul></div>
+        <div class="skill"><h3>Service delivery</h3>
+          <ul class="chips"><li>Incident &amp; request handling</li><li>Ticket follow-up</li><li>Remote support</li><li>Escalation</li><li>Documentation</li></ul></div>
+      </div>
+    </div>
+  </section>
+
+  <!--
+  PROJECTS (add when you have real repositories). Copy this block above #education:
+
+  <section id="projects"><div class="wrap">
+    <h2>Projects</h2>
+    <div class="skills">
+      <div class="skill">
+        <h3><a href="https://github.com/USERNAME/REPO">Repository name</a></h3>
+        <p>One sentence on what you built and what you learned.</p>
+        <ul class="chips"><li>Zabbix</li><li>Linux</li></ul>
+      </div>
+    </div>
+  </div></section>
+  -->
+
+  <section id="education">
+    <div class="wrap">
+      <h2>Education and certifications</h2>
+      <div class="two">
+        <div>
+          <h3>B.Eng. in Electronics and Telecommunications Engineering Technology</h3>
+          <p>Hanoi University of Industry, 9/2019 – 1/2024</p>
+          <p>Graduation classification: Good</p>
+        </div>
+        <div>
+          <h3>Certifications and language</h3>
+          <p>Cisco Certified Network Associate (CCNA), 2023</p>
+          <p>English, level B1 (2024)</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="wrap">
+      <h2>Let’s talk</h2>
+      <p>I’m open to IT Security Support and Security Operations roles. The quickest way to reach me is email.</p>
+      <div class="btns">
+        <a class="btn primary" href="mailto:hthawesome@gmail.com">hthawesome@gmail.com</a>
+        <a class="btn" href="https://github.com/USERNAME">GitHub profile</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer><div class="wrap">© <span id="yr">2026</span> Hoang Trung Hieu. Based in Pho Yen, Thai Nguyen.</div></footer>
+
+<script>
+(function(){
+  document.getElementById('yr').textContent = new Date().getFullYear();
+  var svg = document.getElementById('topo'), NS='http://www.w3.org/2000/svg';
+  var cx=200, cy=170, N=28, nodes=[];
+  function el(n,a){var e=document.createElementNS(NS,n);for(var k in a)e.setAttribute(k,a[k]);return e;}
+  var rings=[{r:78,n:9},{r:128,n:19}], idx=0;
+  rings.forEach(function(ring,ri){
+    for(var i=0;i<ring.n;i++){
+      var a=(i/ring.n)*Math.PI*2 + (ri?0.18:0);
+      var x=cx+Math.cos(a)*ring.r*1.35, y=cy+Math.sin(a)*ring.r;
+      svg.appendChild(el('line',{x1:cx,y1:cy,x2:x,y2:y,'class':'link'}));
+      nodes.push({x:x,y:y});
+    }
+  });
+  nodes.forEach(function(n){
+    n.el=el('circle',{cx:n.x,cy:n.y,r:6,'class':'node'});
+    svg.appendChild(n.el);
+  });
+  svg.appendChild(el('circle',{cx:cx,cy:cy,r:26,'class':'hub'}));
+  var t=el('text',{x:cx,y:cy+4.5,'text-anchor':'middle','class':'hubtext'});
+  t.textContent='NOC'; svg.appendChild(t);
+
+  var status=document.getElementById('status');
+  if(window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  var timer;
+  function cycle(){
+    var n=nodes[Math.floor(Math.random()*nodes.length)];
+    n.el.classList.add('alert');
+    status.textContent='Alert on one node'; status.dataset.state='alert';
+    timer=setTimeout(function(){
+      n.el.classList.remove('alert');
+      status.textContent='Resolved. All nodes up'; status.dataset.state='ok';
+      timer=setTimeout(cycle,3200);
+    },2400);
+  }
+  timer=setTimeout(cycle,1800);
+  document.addEventListener('visibilitychange',function(){ if(document.hidden) clearTimeout(timer); else timer=setTimeout(cycle,1500); });
+})();
+</script>
+</body>
+</html>
